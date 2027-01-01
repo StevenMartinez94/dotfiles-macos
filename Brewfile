@@ -9,6 +9,7 @@ brew "pipenv"
 brew "tree"
 brew "hashicorp/tap/terraform"
 
+cask "photocraft"
 cask "visual-studio-code"
 cask "docker"
 cask "discord"
