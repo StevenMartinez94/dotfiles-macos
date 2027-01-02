@@ -8,6 +8,7 @@ brew "python"
 brew "pipenv"
 brew "tree"
 brew "hashicorp/tap/terraform"
+brew "gh"
 
 cask "photocraft"
 cask "visual-studio-code"
